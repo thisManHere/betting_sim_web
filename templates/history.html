@@ -1,0 +1,24 @@
+{% extends "layout.html" %}
+{% block content %}
+
+<h2>Bet History</h2>
+
+<table>
+    <tr>
+        <th>Event</th>
+        <th>Bet</th>
+        <th>Result</th>
+        <th>Balance After</th>
+    </tr>
+
+    {% for h in user.history %}
+    <tr>
+        <td>{{ h.event }}</td>
+        <td>{{ h.bet_amount }}</td>
+        <td>{{ h.result }}</td>
+        <td>{{ h.balance }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+{% endblock %}

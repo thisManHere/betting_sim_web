@@ -1,0 +1,21 @@
+{% extends "layout.html" %}
+{% block content %}
+<h2>Welcome {{ user.name }}!</h2>
+<p>Balance: {{ user.balance }}</p>
+
+{% if result %}
+<p>Last Bet Result: {{ result }}</p>
+{% endif %}
+
+<form method="POST">
+    <label>Event:</label>
+    <select name="event">
+        {% for e in events %}
+        <option value="{{ e.name }}">{{ e.name }}</option>
+        {% endfor %}
+    </select>
+    <label>Bet Amount:</label>
+    <input type="number" name="bet_amount" min="1" max="{{ user.balance }}" required>
+    <button type="submit">Place Bet</button>
+</form>
+{% endblock %}

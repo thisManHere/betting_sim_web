@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0d0d0d;
+  color: #f2f2f2;
+  font-family: "Poppins", sans-serif;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: min(600px, 90%);
+  background: #161616;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 0 40px rgba(138, 46, 255, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+h1, h2 {
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+h1 {
+  color: #8a2eff;
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+select,
+input[type=number] {
+  padding: 12px;
+  background: #0d0d0d;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  color: #f2f2f2;
+  font-size: 1rem;
+  transition: 0.2s ease;
+}
+select:focus,
+input[type=number]:focus {
+  outline: none;
+  border-color: #8a2eff;
+  box-shadow: 0 0 8px rgba(138, 46, 255, 0.4);
+}
+
+button {
+  padding: 12px 20px;
+  background: #8a2eff;
+  border: none;
+  border-radius: 10px;
+  color: #f2f2f2;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+button:hover {
+  background: rgb(166.5502392344, 97, 255);
+  transform: translateY(-3px);
+}
+button:active {
+  transform: scale(0.97);
+}
+
+.message {
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 600;
+  border-left: 4px solid #8a2eff;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.message.win {
+  border-color: #4fff9b;
+  color: #4fff9b;
+}
+
+.message.lose {
+  border-color: #ff4f4f;
+  color: #ff4f4f;
+}
+
+.balance-box {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 14px;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 1.2rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+th {
+  color: #8a2eff;
+  font-weight: 700;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tbody tr:hover {
+  background: rgba(255, 255, 255, 0.05);
+  transition: 0.2s ease;
+}/*# sourceMappingURL=style.css.map */
